@@ -1,26 +1,26 @@
 class Rollout < Formula
   desc "Google Play Console release management CLI and MCP server"
   homepage "https://github.com/Limetric/rollout"
-  version "1.0.0"
+  version "1.0.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Limetric/rollout/releases/download/v1.0.0/rollout-darwin-arm64"
-      sha256 "9cd82f3eff99e79e14f8cfc77d744dc8d4622546e31b63b8daf6bb995dbfc728"
+      url "https://github.com/Limetric/rollout/releases/download/v1.0.1/rollout-darwin-arm64"
+      sha256 "2980bfe982f5540cfd4063784ef7345ed95df7063362521313267d1fc574400c"
     elsif Hardware::CPU.intel?
-      url "https://github.com/Limetric/rollout/releases/download/v1.0.0/rollout-darwin-amd64"
-      sha256 "74c96e0b1cc40a182842dce295f444503ae806ef105e78924d82bf85effd2ccb"
+      url "https://github.com/Limetric/rollout/releases/download/v1.0.1/rollout-darwin-amd64"
+      sha256 "25be19cf21a13a29f5336a2697e1bb38f918bb28560ddfeb3f86d78267022f44"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Limetric/rollout/releases/download/v1.0.0/rollout-linux-arm64"
-      sha256 "ffd7734b1cf91cd1bba9cd98b4d70c2bfc773a99d416f52eeebfcca36e25fbad"
+      url "https://github.com/Limetric/rollout/releases/download/v1.0.1/rollout-linux-arm64"
+      sha256 "60eee2054efd3db47fffdddf6836c2e448668719fd488c110ff69f9e39ba0aef"
     elsif Hardware::CPU.intel?
-      url "https://github.com/Limetric/rollout/releases/download/v1.0.0/rollout-linux-amd64"
-      sha256 "46eb6afe84a38f6de1c3d0e5bba351615c42959de66307a550e3acb6e7e2756a"
+      url "https://github.com/Limetric/rollout/releases/download/v1.0.1/rollout-linux-amd64"
+      sha256 "f479cfcf9fc1805873d7763a61c89a5d5ab1b2de184733c469b9fc13b75deb24"
     end
   end
 
