@@ -1,26 +1,26 @@
 class Ads < Formula
   desc "Ad platform management CLI and MCP server"
   homepage "https://github.com/Limetric/goads"
-  version "1.3.1"
+  version "1.4.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Limetric/goads/releases/download/v1.3.1/ads-darwin-arm64"
-      sha256 "8aa41ddd3829335f872453cf84f39e7bb37917adff5f643dfa10f229519f68fd"
+      url "https://github.com/Limetric/goads/releases/download/v1.4.0/ads-darwin-arm64"
+      sha256 "dcae8beba5a521be4466852d3c9745c69a5818cc7cddfe76cee31bb159a1d7a8"
     elsif Hardware::CPU.intel?
-      url "https://github.com/Limetric/goads/releases/download/v1.3.1/ads-darwin-amd64"
-      sha256 "23a65b63ce028e2df6c891d76ee77232f8c6f7d976cd04eed83989745412cc8b"
+      url "https://github.com/Limetric/goads/releases/download/v1.4.0/ads-darwin-amd64"
+      sha256 "1e0b5ba1ae2754e8c5d65e307903eaaf2c4f3538dba907c1b47b00db9bafd1e0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Limetric/goads/releases/download/v1.3.1/ads-linux-arm64"
-      sha256 "89a32cde133ed2e2f5fa048c44b332309ab02be7dd37723f53c7d359477ddca9"
+      url "https://github.com/Limetric/goads/releases/download/v1.4.0/ads-linux-arm64"
+      sha256 "7593440a5a18d3e135d22365a25d96b0f9cd804a28b6856575f66b36e646a1b2"
     elsif Hardware::CPU.intel?
-      url "https://github.com/Limetric/goads/releases/download/v1.3.1/ads-linux-amd64"
-      sha256 "743645fc63f8298d156a79e44fc8f43df321ecb25c5493934f43e678129ec937"
+      url "https://github.com/Limetric/goads/releases/download/v1.4.0/ads-linux-amd64"
+      sha256 "1e113ed3d8efcafe68487dd04dcfe7c87bbb73f41733379669ae2e87dce8fca1"
     end
   end
 
