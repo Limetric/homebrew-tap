@@ -1,6 +1,6 @@
 cask "cloudmount" do
-  version "1.28.0"
-  sha256 "ab59b9d71b9509236d59fa989187c7289261824f62e16ccce43ea985c3b76458"
+  version "1.29.0"
+  sha256 "99efd8383323292882186467458c424a0071faaa3dd9ba1a6e642508603a7e35"
 
   url "https://github.com/Limetric/homebrew-tap/releases/download/cloudmount-v#{version}/CloudMount-#{version}-macOS-arm64.dmg"
   name "CloudMount"
